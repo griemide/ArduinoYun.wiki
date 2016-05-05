@@ -20,9 +20,10 @@ Do the following steps to install a shortcut:
 
 ***
 ### ls -l
-Do the following steps to install a shortcut:/
+Do the following steps to install a shortcut:
 * use PuTTY tool to login via ssh
 * use **vi l** to create file containing one line  ``ls- l``
+* use **Esc** key to change mode and type-in **:wq**
 * use **chmod 755** to make the file executable
 
 
