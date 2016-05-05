@@ -2,10 +2,10 @@ Welcome to the ArduinoYun wiki!
 
 ***
 
-## scripts for use with Arduino Yun on SD card
+## Tools for usage with Arduino Yun
 
 * telnet
-* List long
+* ls -l
 
 ### Telnet
 Arduino Yun uses port 6571 on localhost for the serial port of the bridge interface
