@@ -12,7 +12,7 @@ Arduino Yun uses port 6571 on localhost for the serial port of the bridge interf
 
 Do the following steps to install a shortcut:
 *use PuTTY tool to login via ssh
-*use **vi tn** to create file containing one line  ``unix telnet localhost 6571``
+*use **vi tn** to create file containing one line  ``telnet localhost 6571``
 
 *use **Esc** key to change mode and type-in **:wq**
 *use **chmod 755** to make the file executable
@@ -23,7 +23,7 @@ Do the following steps to install a shortcut:
 ### ls -l
 Do the following steps to install a shortcut:/
 *use PuTTY tool to login via ssh
-use **vi l** to create file containing one line  ``ls- l
+use **vi l** to create file containing one line  ``ls- l``
 *use **chmod 755** to make the file executable
 
 
