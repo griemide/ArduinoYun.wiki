@@ -17,6 +17,8 @@ Do the following steps to install a shortcut:
 * use **chmod 755** to make the file executable
 * change to **/usr/bin**
 * create soft link by typing **ln -s /mnt/sda1/arduino/www/tn tn**
+* type **tn** to start telnet session
+* type **ctrl c** and **e** to end telnet session 
 
 ***
 ### ls -l
