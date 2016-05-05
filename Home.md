@@ -22,7 +22,7 @@ Do the following steps to install a shortcut:
 ### ls -l
 Do the following steps to install a shortcut:
 * use PuTTY tool to login via ssh
-* type **vi l** to create a file **l** via **vi** editor which contains the one line  ``ls- l``
+* type **vi l** to create a file **l** using build-in **vi**-editor which contains the line ``ls- l``
 * type **Esc** key to change input mode and 
 * type **:wq** to **w**rite the file and **q**uit 
 * type **chmod 755** to make the file executable
